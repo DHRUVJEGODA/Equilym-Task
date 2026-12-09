@@ -133,4 +133,6 @@ otherwise even the scaled model will give wrong answers.
 
 ## AI assistance
 
-This solution was written with help from Claude (Anthropic) as an AI coding assistant.
+I used Claude (Anthropic) as an AI coding assistant to help write and debug the code and documentation.
+I chose the task, reviewed every step, and checked the results myself. I can explain all design decisions,
+including the model choice, scaling, cross-validation setup and the error analysis.
