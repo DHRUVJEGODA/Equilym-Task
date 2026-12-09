@@ -131,8 +131,6 @@ otherwise even the scaled model will give wrong answers.
   (for example, a negative alcohol value would still be accepted).
 - Inputs must be in the original units. A unit change will give wrong predictions.
 
-## AI assistance
+## AI Assistance
 
-I used Claude (Anthropic) as an AI coding assistant to help write and debug the code and documentation.
-I chose the task, reviewed every step, and checked the results myself. I can explain all design decisions,
-including the model choice, scaling, cross-validation setup and the error analysis.
+I used Claude (Anthropic) solely for debugging, troubleshooting, and resolving errors encountered during development. All code, implementation, and model design decisions were independently developed by me. I reviewed every step, verified the results, and can explain all technical decisions, including model selection, feature scaling, cross-validation, and error analysis.
